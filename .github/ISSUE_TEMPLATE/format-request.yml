@@ -1,0 +1,25 @@
+name: Pixel Format / Bitstream Request
+description: Request support for a new raw YUV, Bayer RAW, packing layout, or video container/codec feature
+title: "[Format]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: format_name
+    attributes:
+      label: Format / Layout Name
+      placeholder: e.g. YUV422P10LE, MIPI RAW14, NV12 10-bit tiled, AV1 OBU
+    validations:
+      required: true
+  - type: textarea
+    id: memory_layout
+    attributes:
+      label: Memory Layout / Bit Packing & Alignment Details
+      description: Describe planes, bit depth, endianness, stride/scanline padding, or link to specification.
+    validations:
+      required: true
+  - type: textarea
+    id: sample_cmd
+    attributes:
+      label: Sample FFmpeg Command or Synthetic Sample (Optional)
+      description: Please do NOT upload confidential company dumps. A short FFmpeg command or synthetic test snippet is ideal.
+      render: bash

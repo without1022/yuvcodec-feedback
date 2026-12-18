@@ -1,0 +1,29 @@
+name: Bug Report
+description: Report a decoding, rendering, stride alignment, or bitstream analysis bug on yuvcodec.com
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: module
+    attributes:
+      label: Affected Module
+      options:
+        - Raw YUV / RGB / Bayer Viewer
+        - Compare & PSNR / SSIM / 16x16 Block MSE
+        - Compressed Image / HEIC Inspector & Raw Export
+        - H.264 / HEVC Bitstream Analyzer & GOP QA
+        - FFmpeg Command Generator
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened vs. Expected behavior
+      description: Include pixel format, resolution, stride/scanlines, or codec profile if applicable.
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & OS
+      placeholder: e.g. Chrome 134 on macOS / Linux / Windows
